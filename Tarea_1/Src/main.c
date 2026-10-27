@@ -20,7 +20,7 @@
  * La fotocompuerta de PA4 suma 1 y la de PC2 resta 1.
  * El LED de PH1 parpadea cada segundo para indicar que la tarjeta funciona.
  *
- * PINES
+ *   PINES
  *   Dígitos (se prenden con 0)      Segmentos (se prenden con 0)
  *   PIN 1 ----- PC5  (miles)        a ----- PB12    e ----- PC10
  *   PIN 2 ----- PC6  (centenas)     b ----- PA12    f ----- PA11
@@ -31,7 +31,7 @@
  *   PA4 ----- Aumenta (EXTI4)       PH1
  *   PC2 ----- Disminuye (EXTI2)
  *
- * FUNCIONAMIENTO
+ *   FUNCIONAMIENTO
  * - Arranque: se lee el nivel de cada fotocompuerta con el haz libre.
  *   Las dos deben estar libres al encender.
  * - TIM9 (1 s): invierte PH1 (LED 1 s encendido y 1 s apagado).
@@ -41,7 +41,7 @@
  * - EXTI4 y EXTI2: si el sistema está en REPOSO, pasan a AUMENTA o
  *   DISMINUYE. Si no, el evento se ignora.
  *
- * ESTADOS (main)
+ *   ESTADOS (main)
  *   El refresco del display va fuera de la máquina de estados, así que
  *   funciona siempre.
  *
