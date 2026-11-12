@@ -41,7 +41,7 @@
  * - EXTI4 y EXTI2: si el sistema está en REPOSO, pasan a AUMENTA o
  *   DISMINUYE. Si no, el evento se ignora.
  *
- *   ESTADOS (main)
+ * ESTADOS (main)
  *   El refresco del display va fuera de la máquina de estados, así que
  *   funciona siempre.
  *
@@ -116,16 +116,16 @@ const PinSegmento mapeo[7] = {
 // Bits [g f e d c b a]: 0 enciende el segmento y 1 lo apaga
 const uint8_t tabla_7seg[10] = {
     //     gfedcba
-    0b11000000, // 0
-    0b11111001, // 1
-    0b10100100, // 2
-    0b10110000, // 3
-    0b10011001, // 4
-    0b10010010, // 5
-    0b10000010, // 6
-    0b11111000, // 7
-    0b10000000, // 8
-    0b10010000  // 9
+    0b11000000,
+    0b11111001,
+    0b10100100,
+    0b10110000,
+    0b10011001,
+    0b10010010,
+    0b10000010,
+    0b11111000,
+    0b10000000,
+    0b10010000 
 };
 
 volatile EstadoSistema Estado = REPOSO;
