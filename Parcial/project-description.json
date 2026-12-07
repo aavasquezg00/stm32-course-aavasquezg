@@ -1,26 +1,26 @@
 {
-  "name": "Tarea_1",
+  "name": "Parcial",
   "configurations": [
     {
       "name": "Debug",
       "type": "Executable",
-      "output_filename": "Tarea_1",
+      "output_filename": "Parcial",
       "mcu": "STM32F411RET6",
       "board": "NUCLEO-F411RE",
       "toolchain_type": "GCC",
       "toolchain_prefix": "",
       "sources": [
         {
-          "path": "Src/syscall.c"
+          "path": "Core/Src/syscall.c"
         },
         {
-          "path": "Src/sysmem.c"
+          "path": "Core/Src/sysmem.c"
         },
         {
-          "path": "Src/main.c"
+          "path": "Core/Src/main.c"
         },
         {
-          "path": "Src/startup_stm32f411xx.S"
+          "path": "Core/Src/startup_stm32f411xx.S"
         }
       ],
       "tools": [
@@ -40,7 +40,7 @@
             "-O0",
             "-g3",
             "-ggdb",
-            "-IInc",
+            "-ICore/Inc",
             "-DRTE_DEVICE_STARTUP_STM32F4XX",
             "-DDEBUG",
             "-x",
@@ -65,7 +65,7 @@
             "-O0",
             "-g3",
             "-ggdb",
-            "-IInc",
+            "-ICore/Inc",
             "-DRTE_DEVICE_STARTUP_STM32F4XX",
             "-DDEBUG"
           ]
@@ -86,7 +86,7 @@
             "-O0",
             "-g3",
             "-ggdb",
-            "-IInc",
+            "-ICore/Inc",
             "-DRTE_DEVICE_STARTUP_STM32F4XX",
             "-DDEBUG",
             "-fno-rtti",
@@ -98,7 +98,7 @@
           "type": "cpp_linker",
           "flags": [
             "-Tstm32f411xe_flash.ld",
-            "-Wl,-Map=Tarea_1.map",
+            "-Wl,-Map=Parcial.map",
             "-u",
             "_printf_float",
             "--specs=nosys.specs",
@@ -117,23 +117,23 @@
     {
       "name": "Release",
       "type": "Executable",
-      "output_filename": "Tarea_1",
+      "output_filename": "Parcial",
       "mcu": "STM32F411RET6",
       "board": "NUCLEO-F411RE",
       "toolchain_type": "GCC",
       "toolchain_prefix": "",
       "sources": [
         {
-          "path": "Src/syscall.c"
+          "path": "Core/Src/syscall.c"
         },
         {
-          "path": "Src/sysmem.c"
+          "path": "Core/Src/sysmem.c"
         },
         {
-          "path": "Src/main.c"
+          "path": "Core/Src/main.c"
         },
         {
-          "path": "Src/startup_stm32f411xx.S"
+          "path": "Core/Src/startup_stm32f411xx.S"
         }
       ],
       "tools": [
@@ -151,7 +151,7 @@
             "-Wpedantic",
             "-Wno-unused-parameter",
             "-Os",
-            "-IInc",
+            "-ICore/Inc",
             "-DRTE_DEVICE_STARTUP_STM32F4XX",
             "-x",
             "assembler-with-cpp",
@@ -173,7 +173,7 @@
             "-Wpedantic",
             "-Wno-unused-parameter",
             "-Os",
-            "-IInc",
+            "-ICore/Inc",
             "-DRTE_DEVICE_STARTUP_STM32F4XX"
           ]
         },
@@ -191,7 +191,7 @@
             "-Wpedantic",
             "-Wno-unused-parameter",
             "-Os",
-            "-IInc",
+            "-ICore/Inc",
             "-DRTE_DEVICE_STARTUP_STM32F4XX",
             "-fno-rtti",
             "-fno-exceptions",
@@ -202,7 +202,7 @@
           "type": "cpp_linker",
           "flags": [
             "-Tstm32f411xe_flash.ld",
-            "-Wl,-Map=Tarea_1.map",
+            "-Wl,-Map=Parcial.map",
             "-u",
             "_printf_float",
             "--specs=nosys.specs",
@@ -220,7 +220,7 @@
     }
   ],
   "source_ide": "Empty",
-  "path": "/tmp/stm32cube_for_vscode_empty_project_IYE5ZN",
+  "path": "/tmp/stm32cube_for_vscode_empty_project_VcZ9uC",
   "languages": [
     "CPP",
     "C"
